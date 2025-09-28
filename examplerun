@@ -1,0 +1,83 @@
+PS C:\Users\dawha\NLP\Assignment2> & "C:/Program Files/Python39/python.exe" c:/Users/dawha/NLP/Assignment2/assignment2.py
+sigmoid: tests OK.
+inference_layer: tests OK.
+inference_2layers: tests OK.
+bce_forward_test: tests OK.
+gradients: tests OK.
+update_params: tests OK.
+Extracting features...
+Training for 8 iterations...
+Iteration 0: Train Loss = 0.9813
+Training complete!
+train_nn: tests OK. Please thoroughly test convergence
+Extracting features...
+Training for 100000 iterations...
+Iteration 0: Train Loss = 0.6900
+c:\Users\dawha\NLP\Assignment2\assignment2.py:27: RuntimeWarning: overflow encountered in exp
+  y = 1/ ( 1 + np.exp(-x))
+Iteration 10000: Train Loss = 0.2827
+Iteration 20000: Train Loss = 0.1241
+Iteration 30000: Train Loss = 0.0808
+Iteration 40000: Train Loss = 0.0926
+Iteration 50000: Train Loss = 0.0564
+Iteration 60000: Train Loss = 0.0391
+Iteration 70000: Train Loss = 0.0334
+Iteration 80000: Train Loss = 0.0290
+Iteration 90000: Train Loss = 0.0258
+Training complete!
+
+==================================================
+EXAMPLES FROM TEST SET
+==================================================
+
+Example 1:
+Tweet: Bro:U wan cut hair anot,ur hair long Liao bo
+Me:since ord liao,take it easy lor ...
+c:\Users\dawha\NLP\Assignment2\assignment2.py:475: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  print(f"y_hat value: {float(y_hat[0]):.4f}")
+y_hat value: 0.9768
+Prediction: Positive sentiment
+Actual label: Positive
+----------------------------------------
+
+Example 2:
+Tweet: @heyclaireee is back! thnx God!!! i'm so happy :)...
+y_hat value: 0.9768
+Prediction: Positive sentiment
+Actual label: Positive
+----------------------------------------
+
+Example 3:
+Tweet: @BBCRadio3 thought it was my ears which were malfunctioning, thank goodness you ...
+y_hat value: 0.9768
+Prediction: Positive sentiment
+Actual label: Positive
+----------------------------------------
+
+Example 4:
+Tweet: @HumayAG 'Stuck in the centre right with you. Clowns to the right, jokers to the...
+y_hat value: 0.9768
+Prediction: Positive sentiment
+Actual label: Positive
+----------------------------------------
+
+Example 5:
+Tweet: Happy Friday :-) http://t.co/iymPIlWXFY...
+y_hat value: 0.9768
+Prediction: Positive sentiment
+Actual label: Positive
+----------------------------------------
+
+==================================================
+CUSTOM EXAMPLE
+==================================================
+Tweet: One Battle After another was astonishing. I have never seen a film like it before, a truly wonderful and unique experience!
+c:\Users\dawha\NLP\Assignment2\assignment2.py:496: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  print(f"y_hat value: {float(y_hat[0]):.4f}")
+y_hat value: 0.5303
+Positive sentiment
+
+==================================================
+FINAL TEST SET ACCURACY: 0.9960
+==================================================
+PS C:\Users\dawha\NLP\Assignment2> 
